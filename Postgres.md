@@ -1,0 +1,19 @@
+Create a database
+
+    CREATE DATABASE myproject;
+    CREATE USER myprojectuser WITH PASSWORD 'password';
+    GRANT ALL PRIVILEGES ON DATABASE myproject TO myprojectuser;
+
+
+Django connection to a postgres databse settings
+ 
+    DATABASES = {
+        'default': {
+            'ENGINE': 'django.db.backends.postgresql',
+            'NAME': 'mydatabase',
+            'USER': 'mydatabaseuser',
+            'PASSWORD': 'mypassword',
+            'HOST': '127.0.0.1',
+            'PORT': '5432',
+        }
+    }
