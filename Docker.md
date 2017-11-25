@@ -1,3 +1,2 @@
 Compose and Django
-
-    https://docs.docker.com/compose/django/
+https://docs.docker.com/compose/django/
