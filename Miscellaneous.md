@@ -1,3 +1,20 @@
+### Virtual evironments
+creation / activation / deactivation virtualenv
+
+    virtualenv test-env
+    source test-env/bin/activate
+    deactivate
+
+
+
+see all environment variables
+
+    printenv
+
+print environment variable
+
+    echo $PATH
+
 ###  Bash Prompt (Mac)
 Customize the bash prompt
 
@@ -21,21 +38,3 @@ To show the current virtualenv on the bash prompt
 
     #customize setup prompt
     export PS1="${VENV}\D{} \u \W $ "
-
-
-### Virtual evironments
-creation / activation / deactivation virtualenv
-
-    virtualenv test-env
-    source test-env/bin/activate
-    deactivate
-
-
-
-see all environment variables
-
-    printenv
-
-print environment variable
-
-    echo $PATH
