@@ -38,3 +38,23 @@ To show the current virtualenv on the bash prompt
 
     #customize setup prompt
     export PS1="${VENV}\D{} \u \W $ "
+
+###  Python (Mac)
+
+https://docs.python.org/3.4/using/mac.html
+
+  4 # Setting PATH for Python 2.7
+  5 # The original version is saved in .bash_profile.pysave
+  6 PATH="/Library/Frameworks/Python.framework/Versions/2.7/bin:${PATH}"
+  7 export PATH
+  8 
+  9 # Setting PATH for Python 3.4
+ 10 # The orginal version is saved in .bash_profile.pysave
+ 11 PATH="/Library/Frameworks/Python.framework/Versions/3.4/bin:${PATH}";
+ 12 #PATH="/Library/Frameworks/Python.framework/Versions/3.6/bin:${PATH}";
+ 13 export PATH
+ 14 
+ 15 alias python='python3'
+ 16 alias python2='python2'
+ 17 alias pip=pip3
+ 18 alias pip2=pip2
