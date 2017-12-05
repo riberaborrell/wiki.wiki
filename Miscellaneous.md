@@ -58,3 +58,11 @@ https://docs.python.org/3.4/using/mac.html
  16 alias python2='python2'
  17 alias pip=pip3
  18 alias pip2=pip2
+
+
+
+Remove daemons and agents from startup process
+
+    /Library/StartUpItems
+    /Library/LaunchDaemons
+    /Library/LaunchAgents
