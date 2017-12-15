@@ -6,9 +6,10 @@ add data to a volume (Example: data/test.txt)
 
 prepare postgres container with production db
 
-    docker run -d --name postgres-cont -v docker-production:/db postgres:9.3 # postgres container creation
-    docker exec -i postgres-cont psql -U postgres postgres < db/docker-production.sql
-    docker run -i -t --rm --link postgres-cont:postgres postgres:9.3 psql -h postgres -U postgres
+    docker run -d --name postgres-cont -v docker-production:/db postgres:9.3 # create postgres container
+    docker exec -i postgres-cont createdb -U postgres docker-production # create an empty database
+    docker exec -i postgres-cont psql -U postgres docker-production < db/docker-production.sql # populate the empty database
+    docker run -i -t --rm --link postgres-cont:postgres postgres:9.3 psql -h postgres -U postgres # connect to the database
    
 
 Docker Postgres image
