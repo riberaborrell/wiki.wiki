@@ -17,3 +17,9 @@ Django connection to a postgres databse settings
             'PORT': '5432',
         }
     }
+
+Create a dump file
+
+    sudo su postgres
+    pg_dump mydatabase -f /tmp/pgdump.sql
+
