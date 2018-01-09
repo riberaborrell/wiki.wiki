@@ -28,3 +28,14 @@ Create a dump file
     sudo su postgres
     pg_dump mydatabase -f /tmp/pgdump.sql
 
+
+Useful commands
+
+    \l  #list of databases
+    \du  #list of rolles (users)
+    \deu+  #list of user mappings
+    \dt  #list of relations (tables)
+    \d+ tablename  #table description
+
+
+
