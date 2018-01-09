@@ -1,3 +1,8 @@
+Docu: https://www.postgresql.org/docs/
+
+Get started (v 9.5): https://postgresapp.com/
+
+
 Create a database
 
     CREATE DATABASE myproject;
