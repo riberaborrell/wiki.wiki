@@ -66,3 +66,16 @@ Remove daemons and agents from startup process
     /Library/StartUpItems
     /Library/LaunchDaemons
     /Library/LaunchAgents
+
+
+###  Shells (Mac)
+Bash
+
+.bashrc #new interactive shell (ask for log in)
+
+.bash_profile #after being log in
+
+However, when Terminal.app on MacOS opens a new window, it will run .bash_profile. Not, as users familiar with other Unix systems would expect, .bashrc. Therefore, we could keeep it empty.
+
+bin/bash
+bin/zsh --login
