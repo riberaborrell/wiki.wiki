@@ -1,8 +1,8 @@
 add data to a volume (Example: data/test.txt)
 
     docker volume create volname
-    docker run -v volname:/data --name helper ubuntu:16.04 bash
-    docker run -it -v volname:/data --name helper ubuntu:16.04 bash #interactive mode
+    docker run -v volname:/data --name helper ubuntu:16.04 bash # -v: bind mount a volume into /data/ in the container helper
+    docker run -it -v volname:/data --name helper ubuntu:16.04 bash # -it: interactive mode
     docker cp data/test.txt helper:/data/
 
 prepare postgres container with production db
