@@ -1,6 +1,11 @@
-Docu: https://www.postgresql.org/docs/
+Documentation
 
-Get started (v 9.5): https://postgresapp.com/
+    https://www.postgresql.org/docs/
+    https://www.postgresql.org/docs/9.2/static/ddl-constraints.html #FK definition in table creation
+
+Instalation
+
+    https://postgresapp.com/
 
 
 Useful commands
@@ -41,6 +46,8 @@ Insertion depending on the type of data
  
     to_date('XXXX-XX-XX', 'YYYY-MM-DD') #date type 
     timestamp 'XXXX-XX-XX XX:XX:XX' #timestamp type
+    #day number from timespan
+
 
 Django connection to a postgres databse settings
  
@@ -59,15 +66,4 @@ Create a dump file
 
     sudo su postgres
     pg_dump mydatabase -f /tmp/pgdump.sql
-
-
-Useful commands
-
-    \l  #list of databases
-    \du  #list of rolles (users)
-    \deu+  #list of user mappings
-    \dt  #list of relations (tables)
-    \d+ tablename  #table description
-
-
 
