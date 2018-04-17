@@ -22,6 +22,7 @@ Create a database
     CREATE DATABASE myproject;
     CREATE USER myprojectuser WITH PASSWORD 'password';
     GRANT ALL PRIVILEGES ON DATABASE myproject TO myprojectuser;
+    ALTER DATABASE myproject OWNER TO myprojectuser;
 
     
 Create a table
