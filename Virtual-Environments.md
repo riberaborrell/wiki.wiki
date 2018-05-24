@@ -1,7 +1,4 @@
 
-
-
-### Virtual evironments
 creation / activation / deactivation virtualenv
 
     virtualenv test-env
@@ -17,9 +14,3 @@ see all environment variables
 print environment variable
 
     echo $PATH
-
-Remove daemons and agents from startup process
-
-    /Library/StartUpItems
-    /Library/LaunchDaemons
-    /Library/LaunchAgents
