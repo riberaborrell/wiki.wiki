@@ -41,6 +41,10 @@ Home brew installed
        
        sh -c "$(curl -fsSL https://raw.githubusercontent.com/robbyrussell/oh-my-zsh/master/tools/install.sh)"
 
+2. Antigen installation
+
+       curl -L git.io/antigen > antigen.zsh
+
 ### personal ~/.zshrc file
 
 
