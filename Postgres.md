@@ -8,6 +8,25 @@ Instalation
     https://postgresapp.com/
 
 
+Move Postgresql data directory
+```
+# show default data directory
+psql -U postgres
+show data_directory ;
+
+# stop postgresql service
+service postgresql stop
+
+# copy old data directory
+sudo rsync -av /old-data-directory/postgresql /new-data-directory/postgresql
+
+# pointing new data location
+sudo vim /etc/postgresql/10/main/postgresql.conf
+data_directory = '/new-data-directory/postgresql/10/main'
+
+# start postgresql service
+service postgresql start
+```
 Useful commands
 
     \l  #list of databases
