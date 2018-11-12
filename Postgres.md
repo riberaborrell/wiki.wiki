@@ -67,7 +67,19 @@ Insertion depending on the type of data
 to_date('XXXX-XX-XX', 'YYYY-MM-DD') #date type 
 timestamp 'XXXX-XX-XX XX:XX:XX' #timestamp type
 #day number from timespan
+```
+views
+```
+# list views
+select table_name from INFORMATION_SCHEMA.views;
 
+#create view
+CREATE [ OR REPLACE ] [ TEMP | TEMPORARY ] VIEW name [ ( column_name [, ...] ) ]
+    AS query
+
+#drop view
+DROP VIEW name;
+```
 
 Django connection to a postgres databse settings
 ``` 
