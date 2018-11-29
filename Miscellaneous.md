@@ -1,4 +1,27 @@
 ## Unix Commands
+Users and groups
+```
+# all information about users
+getent passwd
+
+# list all users
+getent passwd | cut -d':' -f1
+
+# list all sudo users
+getent group sudo | cut -d: -f4
+
+# create new group 
+groupadd group_name
+
+# add user to a group
+useradd -G group_name user_name
+
+# add user to sudoers
+adduser user_name sudo
+
+
+
+```
 Screen
 ```
 # make new session
