@@ -3,12 +3,13 @@ Documentation:
 source: https://www.python.org
 ```
 
-Installation:
+## Installation with Brew:
 ```
+$ brew update
 $ brew install python
 ```
 
-Errors:
+Error by linking:
 ```
 $ brew link python
 $ Error :...
@@ -21,7 +22,19 @@ $ sudo chown $(whoami):admin /usr/local/Frameworks
 ```
 
 ## Install multiple versions of python
-#### Pyenv
+#### Keeping multiple versions on brew
+```
+$ brew unlink python
+$ brew install https://raw.githubusercontent.com/Homebrew/homebrew-core/f2a764ef944b1080be64bd88dca9a1d80130c558/Formula/python.rb
+
+# list installed python versions
+$ ls /usr/local/Cellar/python
+
+# switch between installed python versions
+brew switch python version
+```
+
+#### Using Pyenv
 ```
 brew update
 brew install pyenv
