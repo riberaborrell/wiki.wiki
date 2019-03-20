@@ -28,7 +28,7 @@ https://github.com/Homebrew/homebrew-core/blob/master/Formula/python.rb
 
 ```
 $ brew unlink python
-$ brew install https://raw.githubusercontent.com/Homebrew/homebrew-core/f2a764ef944b1080be64bd88dca9a1d80130c558/Formula/python.rb
+$ brew install --ignore-dependencies https://raw.githubusercontent.com/Homebrew/homebrewcore/f2a764ef944b1080be64bd88dca9a1d80130c558/Formula/python.rb
 
 # list installed python versions
 $ ls /usr/local/Cellar/python
