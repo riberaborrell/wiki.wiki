@@ -19,3 +19,24 @@ $ sudo mkdir /usr/local/Frameworks
 # Permission the directory correctly:
 $ sudo chown $(whoami):admin /usr/local/Frameworks
 ```
+
+## Install multiple versions of python
+#### Pyenv
+```
+brew update
+brew install pyenv
+echo 'eval "$(pyenv init -)"' >> ~/.bash_profile
+source ~/.bash_profile
+pyenv install 3.5.0
+pyenv install 3.7.0
+pyenv install -l | grep -ow [0-9].[0-9].[0-9]
+pyenv versions
+pyenv local 3.x.x
+pyenv global 3.x.x
+```
+Error: can't decompress data; zlib not available
+```
+brew install readline xz
+xcode-select --install
+brew install zlib
+```
