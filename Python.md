@@ -23,6 +23,9 @@ $ sudo chown $(whoami):admin /usr/local/Frameworks
 
 ## Install multiple versions of python
 #### Keeping multiple versions on brew
+Find the Formula for the python version that you need
+https://github.com/Homebrew/homebrew-core/blob/master/Formula/python.rb
+
 ```
 $ brew unlink python
 $ brew install https://raw.githubusercontent.com/Homebrew/homebrew-core/f2a764ef944b1080be64bd88dca9a1d80130c558/Formula/python.rb
