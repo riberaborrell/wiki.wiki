@@ -1,8 +1,29 @@
+The shell is defined as a command line interpreter. The shell provides the user an interface to the UNIX system. It gathers input and executes programs based on that input. 
 ## Bash Shell
 
-.bashrc #new interactive shell (ask for log in)
+### Login Bash Shell
+First process that executes under your userID when you log in for an interactive session. Login shells typically read a file that does things like setting environment variables:
+```
+/etc/profile (Bourne shell)
+~/.profile (Bourne shell)
+.bash_profile (Bash)
+/etc/zprofile (Zsh)
+~/.zprofile (Zsh)
+```
+The user can add shell customizations:
+```
+$TERM (type of terminal that we are using)
+$PATH (list directories to local commands)
+$PS1, $PS2, ... (Bash prompt variables)
+```
 
-.bash_profile #after being log in
+### Interactive Bash Shell
+When you start a shell in a terminal in an existing session, you get an interactive, non-login shell. That shell might read a shell configuration file
+```
+~/.bashrc (Bash,  invoked as bash
+/etc/zshrc (Zsh)
+~/.zshrc (Zsh)
+```
 
 However, when Terminal.app on MacOS opens a new window, it will run .bash_profile. Not, as users familiar with other Unix systems would expect, .bashrc. Therefore, we could keeep it empty.
 
@@ -44,31 +65,3 @@ Home brew installed
 2. Antigen installation
 
        curl -L git.io/antigen > antigen.zsh
-
-### personal ~/.zshrc file
-
-
-```
-# Setting PATH for Python 2.7
-# The original version is saved in .bash_profile.pysave
-PATH="/Library/Frameworks/Python.framework/Versions/2.7/bin:${PATH}"
-export PATH
-
-# Setting PATH for Python 3.4
-# The orginal version is saved in .bash_profile.pysave
-PATH="/Library/Frameworks/Python.framework/Versions/3.4/bin:${PATH}";
-#PATH="/Library/Frameworks/Python.framework/Versions/3.6/bin:${PATH}";
-export PATH
-
-# postgresql configuration in .zshrc
-# Setting PATH for posgreSQL 9.3
-#PATH="/Library/PostgreSQL/9.3/bin:$PATH";
-PATH="/Library/PostgreSQL/9.5/bin:$PATH";
-export PATH
-
-# alias
-alias python='python3'
-alias python2='python2'
-alias pip=pip3
-alias pip2=pip2
-```
