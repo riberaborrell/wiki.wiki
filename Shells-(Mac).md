@@ -27,6 +27,12 @@ When you start a shell in a terminal in an existing session, you get an interact
 
 However, when Terminal.app on MacOS opens a new window, it will run .bash_profile. Not, as users familiar with other Unix systems would expect, .bashrc. Therefore, we could keeep it empty.
 
+### Useful commands
+```
+whoami
+passwd
+```
+
 ## Zsh Shell
 ### Requisits
 
