@@ -1,3 +1,4 @@
+## Installation
 1. Intall vim with Brew
 ```
 brew update
@@ -21,6 +22,12 @@ git clone https://github.com/gmarik/Vundle.vim.git ~/.vim/bundle/Vundle.vim
 ```
 :PluginInstall
 ```
+## vimrc file
+https://github.com/eborrell/dotvim
 
-https://realpython.com/blog/python/vim-and-python-a-match-made-in-heaven/
+## Plugins
+* Latex: https://github.com/xuhdev/vim-latex-live-preview
+
+## Info
+* https://realpython.com/blog/python/vim-and-python-a-match-made-in-heaven/
 
