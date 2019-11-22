@@ -1,8 +1,13 @@
 ## Installation
-1. Intall vim with Brew
+1. Intall vim
 ```
-brew update
-brew install vim
+# os x
+sudo brew update
+sudo brew install vim
+
+# ubuntu
+sudo apt-get update
+sudo apt-get install vim 
 ```
 2. Check vim version and everything that vim has compiled
 ```
@@ -13,15 +18,17 @@ vim --version # latest =  8.1
 vim   
 :echo has('python3')
 ```
-4. Install Vundle
+4. Install Vundle (https://github.com/VundleVim/Vundle.vim)
 ```
-git clone https://github.com/gmarik/Vundle.vim.git ~/.vim/bundle/Vundle.vim
-```
+# clone project
+git clone https://github.com/VundleVim/Vundle.vim.git ~/.vim/bundle/Vundle.vim
 
-5. Install Plugins
-```
+# configure plugins (see https://github.com/VundleVim/Vundle.vim)
+
+# install plugins
 :PluginInstall
 ```
+
 ## vimrc file
 https://github.com/eborrell/dotvim
 
