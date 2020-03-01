@@ -32,6 +32,7 @@ Useful commands
 \l  #list of databases
 \du  #list of rolles (users)
 \deu+  #list of user mappings
+\c myproject
 \dt  #list of relations (tables)
 \d+ tablename  #table description
 ```
