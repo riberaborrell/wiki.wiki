@@ -1,5 +1,4 @@
-## Unix Commands
-Users and groups
+### Users and groups
 ```
 # all information about users
 getent passwd
@@ -18,11 +17,21 @@ useradd -G group_name user_name
 
 # add user to sudoers
 adduser user_name sudo
-
-
-
 ```
-Screen
+
+### Storage
+```
+# show total storage of a directory
+du -h -s -x .
+
+# show storage of a directory
+du -h .
+
+# show the largest file/directories
+du -a . | sort -n -r | head -n 10 
+```
+
+### Screen
 ```
 # make new session
 screen -S sessionname
@@ -40,7 +49,7 @@ screen -r sessionname
 screen -S 23536 -X quit
 ```
 
-## Others
+### Others
 Remove daemons and agents from startup process
 ```
 /Library/StartUpItems
