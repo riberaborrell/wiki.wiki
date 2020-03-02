@@ -24,11 +24,15 @@ adduser user_name sudo
 # show total storage of a directory
 du -h -s -x .
 
-# show storage of a directory
+# show recursively the storage of all files/directories of a directory
 du -h .
 
-# show the largest file/directories
-du -a . | sort -n -r | head -n 10 
+# show recursively the storage of the files/directories of a directory (first level)
+du -h --max-depth=1 .
+
+# show the n largest file/directories of a directory
+du -a . | sort -n -r | head -n 10
+du -a --max-depth=1 . | sort -n -r | head -n 10 
 ```
 
 ### Screen
