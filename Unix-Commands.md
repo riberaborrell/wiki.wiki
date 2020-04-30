@@ -53,6 +53,14 @@ screen -r sessionname
 screen -S 23536 -X quit
 ```
 
+### Rsync
+```
+# From remote to local
+rsync -e ssh user@host:source_directory destination
+# From local to remote
+rsync -e ssh source directory user@host:destination
+```
+
 ### Others
 Remove daemons and agents from startup process
 ```
