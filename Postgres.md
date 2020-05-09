@@ -1,14 +1,14 @@
-## Documentation
+# Documentation
 ```
 https://www.postgresql.org/docs/
 https://www.postgresql.org/docs/9.2/static/ddl-constraints.html #FK definition in table creation
 ```
-## Instalation
+# Instalation
 ```
 https://postgresapp.com/
 ```
-## Useful commands
-#### General overview
+# Useful commands
+### General overview
 ```
 \l  #list of databases
 \du  #list of rolles (users)
@@ -17,7 +17,7 @@ https://postgresapp.com/
 \dt  #list of relations (tables)
 \d+ tablename  #table description
 ```
-#### Databases
+### Databases
 Create a database
 ```
 CREATE DATABASE myproject;
@@ -26,19 +26,37 @@ GRANT ALL PRIVILEGES ON DATABASE myproject TO myprojectuser;
 ALTER DATABASE myproject OWNER TO myprojectuser;
 ```
 
-#### Tables
+### Tables
 Create a table
 ```
 CREATE TABLE table_name(
    column1 datatype,
    column2 datatype,
-   column3 datatype,
    .....
    columnN datatype,
    PRIMARY KEY( one or more columns )
 );
 ```
-Insert data into table
+Delete a table
+```
+DROP TABLE table_name ;
+```
+Query a table
+```
+select * from table_name ;
+```
+### Columns
+Add column into a table
+```
+ALTER TABLE table_name ADD COLUMN column_name data_type ;
+```
+Delete column from a table
+```
+ALTER TABLE table_name DROP COLUMN column_name ;
+```
+
+### Rows
+Insert row (data) into table
 ```
 INSERT INTO TABLE_NAME (column1, column2, column3,...columnN)
 VALUES (value1, value2, value3,...valueN);
@@ -49,11 +67,13 @@ to_date('XXXX-XX-XX', 'YYYY-MM-DD') #date type
 timestamp 'XXXX-XX-XX XX:XX:XX' #timestamp type
 #day number from timespan
 ```
-Delete table
+Delete row from a table
 ```
-DROP TABLE table_name ;
+DELETE FROM table_name WHERE table_name.id = row_number ;
 ```
-#### Views
+
+
+### Views
 ```
 # list views
 select table_name from INFORMATION_SCHEMA.views;
