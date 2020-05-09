@@ -1,16 +1,45 @@
-Documentation:
+# Python in OS X
+## Uninstall MacPorts
 ```
-source: https://www.python.org
+https://guide.macports.org/chunked/installing.macports.uninstalling.html
 ```
 
-## Python Installation with Brew:
+## Uninstall previous python versions
+* Determine python location
+```
+$ which python
+```
+* list installed python versions
+```
+$ ls /usr/local/Cellar/python
+```
+* uninstall python (Homebrew)
+```
+$ brew uninstall --ignore-dependencies python
+```
+
+## Install Python with Pyenv
+* Install pyenv
 ```
 $ brew update
-$ brew install python
+$ brew install pyenv
+```
+* check all versions available and install version
+```
+$ pyenv install -l
+$ pyenv install 3.8.2
+```
+* list of all Python versions installed
+```
+$ pyenv versions
+```
+* Setting local and global version
+```
+$ pyenv local 3.8.2
+$ pyenv global 3.8.2
 ```
 
-Error by linking:
-```
+## old
 $ brew link python
 $ Error :...
   'Permission denied @ dir_s_mkdir - /usr/local/Frameworks
@@ -19,6 +48,12 @@ $ Error :...
 $ sudo mkdir /usr/local/Frameworks
 # Permission the directory correctly:
 $ sudo chown $(whoami):admin /usr/local/Frameworks
+
+Documentation:
+```
+source: https://www.python.org
+```
+
 ```
 
 #### Keep multiple python versions
