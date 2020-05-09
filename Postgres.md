@@ -1,33 +1,14 @@
-Documentation
+## Documentation
 ```
 https://www.postgresql.org/docs/
 https://www.postgresql.org/docs/9.2/static/ddl-constraints.html #FK definition in table creation
 ```
-Instalation
+## Instalation
 ```
 https://postgresapp.com/
 ```
-
-Move Postgresql data directory
-```
-# show default data directory
-psql -U postgres
-show data_directory ;
-
-# stop postgresql service
-service postgresql stop
-
-# copy old data directory
-sudo rsync -av /old-data-directory/postgresql /new-data-directory/postgresql
-
-# pointing new data location
-sudo vim /etc/postgresql/10/main/postgresql.conf
-data_directory = '/new-data-directory/postgresql/10/main'
-
-# start postgresql service
-service postgresql start
-```
-Useful commands
+## Useful commands
+#### General overview
 ```
 \l  #list of databases
 \du  #list of rolles (users)
@@ -36,7 +17,7 @@ Useful commands
 \dt  #list of relations (tables)
 \d+ tablename  #table description
 ```
-
+#### Databases
 Create a database
 ```
 CREATE DATABASE myproject;
@@ -44,7 +25,8 @@ CREATE USER myprojectuser WITH PASSWORD 'password';
 GRANT ALL PRIVILEGES ON DATABASE myproject TO myprojectuser;
 ALTER DATABASE myproject OWNER TO myprojectuser;
 ```
-    
+
+#### Tables
 Create a table
 ```
 CREATE TABLE table_name(
@@ -56,20 +38,22 @@ CREATE TABLE table_name(
    PRIMARY KEY( one or more columns )
 );
 ```
-
-Insert data
+Insert data into table
 ```
 INSERT INTO TABLE_NAME (column1, column2, column3,...columnN)
 VALUES (value1, value2, value3,...valueN);
 ```
-
 Insertion depending on the type of data
 ``` 
 to_date('XXXX-XX-XX', 'YYYY-MM-DD') #date type 
 timestamp 'XXXX-XX-XX XX:XX:XX' #timestamp type
 #day number from timespan
 ```
-views
+Delete table
+```
+DROP TABLE table_name ;
+```
+#### Views
 ```
 # list views
 select table_name from INFORMATION_SCHEMA.views;
@@ -95,8 +79,28 @@ Django connection to a postgres databse settings
         }
     }
 ```
-Create a dump file
+## Create a dump file
 ```
 sudo su postgres
 pg_dump mydatabase -f /tmp/pgdump.sql
+```
+
+## Move Postgresql data directory
+```
+# show default data directory
+psql -U postgres
+show data_directory ;
+
+# stop postgresql service
+service postgresql stop
+
+# copy old data directory
+sudo rsync -av /old-data-directory/postgresql /new-data-directory/postgresql
+
+# pointing new data location
+sudo vim /etc/postgresql/10/main/postgresql.conf
+data_directory = '/new-data-directory/postgresql/10/main'
+
+# start postgresql service
+service postgresql start
 ```
