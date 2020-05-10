@@ -67,6 +67,10 @@ to_date('XXXX-XX-XX', 'YYYY-MM-DD') #date type
 timestamp 'XXXX-XX-XX XX:XX:XX' #timestamp type
 #day number from timespan
 ```
+Update row from a table
+```
+UPDATE table_name SET column_name1 = value1, column_name2 = value2 ,... WHERE table_name.id = row_number ;
+```
 Delete row from a table
 ```
 DELETE FROM table_name WHERE table_name.id = row_number ;
