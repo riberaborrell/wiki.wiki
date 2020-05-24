@@ -1,1 +1,1 @@
-https://github.com/eborrell/dotvimrc/wiki
+https://github.com/eborrell/dotvimrc
