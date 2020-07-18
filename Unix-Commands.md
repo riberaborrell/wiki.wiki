@@ -53,12 +53,17 @@ screen -r sessionname
 screen -S 23536 -X quit
 ```
 
-### Rsync
+### Rsync and scp
 ```
 # From remote to local
 rsync -e ssh user@host:source_directory destination
 # From local to remote
 rsync -e ssh source directory user@host:destination
+
+# if we have ssh access
+# From remote to local
+scp user@host:/path/file /localpath/file
+scp -r user@host:/path/folder /localpath/folder
 ```
 
 ### Others
