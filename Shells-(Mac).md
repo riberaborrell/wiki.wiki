@@ -29,8 +29,15 @@ However, when Terminal.app on MacOS opens a new window, it will run .bash_profil
 
 ### Useful commands
 ```
+# get user
 whoami
-passwd
+
+# get bash history
+history
+
+# delete bash history
+rm ~/.bash_history or
+rm ~/.zsh_history
 ```
 
 ## Zsh Shell
