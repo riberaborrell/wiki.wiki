@@ -3,7 +3,7 @@
 https://www.postgresql.org/docs/
 https://www.postgresql.org/docs/9.2/static/ddl-constraints.html #FK definition in table creation
 ```
-# Instalation
+# Installation
 ```
 https://postgresapp.com/
 ```
