@@ -1,14 +1,23 @@
-# Documentation
+## Documentation
 https://slurm.schedmd.com/quickstart.html
 
-# User commands
+## User commands
+* reports the state of partitions and nodes managed by Slurm
 ```
-# sinfo: reports the state of partitions and nodes managed by Slurm
 $ sinfo
+```
 
-# squeue: reports the state of jobs or job steps
+* reports the state of jobs or job steps
+```
 $ squeue
+```
 
-# srun: is used to submit a job for execution or initiate job steps in real time
+* srun: submits a job for execution or initiates job steps in real time
+```
 $ srun -p partition_name job_command
+```
+
+* cancels a job
+```
+$ scancel job_id
 ```
