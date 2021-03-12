@@ -26,3 +26,21 @@ $ cat /proc/cpuinfo | grep 'model name' | uniq
 $ cat /proc/cpuinfo | grep processor | wc -l
 
 ```
+
+### GPU info
+- OS X
+```
+# show info related to the graphics and displays
+$ system_profiler SPDisplaysDataType
+
+# model name
+$ system_profiler SPDisplaysDataType | grep 'Chipset Model'
+
+# Video RAM
+$ system_profiler SPDisplaysDataType | grep VRAM
+```
+
+- Linux
+```
+$ lspci | grep VGA
+```
