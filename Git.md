@@ -1,4 +1,4 @@
-#### Git Configuration
+## Git Configuration
 List git configuration
 ```
 git config -l
@@ -21,7 +21,7 @@ git config --global user.email "user@email"
 
 docs: https://git-scm.com/docs/git-config
 
-#### Remotes repositories
+## Remotes repositories
 List existing remotes
 ```
 git remote -v
@@ -38,5 +38,5 @@ git remote set-url origin https://github.com/USERNAME/REPOSITORY.git
 git remote set-url origin git@github.com:USERNAME/REPOSITORY.git
 ```
 
-#### SSH
+## SSH
 see: https://help.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh
