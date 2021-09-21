@@ -1,4 +1,4 @@
-### Users and groups
+# Users and groups
 ```
 # all information about users
 getent passwd
@@ -19,7 +19,7 @@ useradd -G group_name user_name
 adduser user_name sudo
 ```
 
-### Storage
+# Storage
 ```
 # show total storage of a directory
 du -h -s -x .
@@ -35,13 +35,15 @@ du -a . | sort -n -r | head -n 10
 du -a --max-depth=1 . | sort -n -r | head -n 10 
 ```
 
-### Screen
+# Terminal Multiplexer
+
+## Screen
 ```
 # make new session
 screen -S sessionname
 
 # leave session
-cntr-a + d
+ctrl-a + d
 
 # list all screens sessions
 screen -ls
@@ -53,7 +55,25 @@ screen -r sessionname
 screen -S 23536 -X quit
 ```
 
-### Rsync and scp
+## Tmux sessions
+```
+# make new session
+tmux
+
+# rename session
+ctrl-b + $
+
+# leave session
+ctrl-b + d
+
+# list all sessions
+tmux ls
+
+# reattach a session
+tmux a -t sessionname
+```
+
+# Rsync and scp
 ```
 # From remote to local
 rsync -e ssh user@host:source_directory destination
@@ -66,7 +86,7 @@ scp user@host:/path/file /localpath/file
 scp -r user@host:/path/folder /localpath/folder
 ```
 
-### Others
+# Others
 Remove daemons and agents from startup process
 ```
 /Library/StartUpItems
