@@ -29,7 +29,7 @@ $ brew install pyenv
 * check all versions available and install version
 ```
 $ pyenv install -l
-$ pyenv install 3.8.2
+$ pyenv install 3.9.7
 ```
 * list of all Python versions installed
 ```
@@ -39,6 +39,10 @@ $ pyenv versions
 ```
 $ pyenv local 3.8.2
 $ pyenv global 3.8.2
+```
+* find directory of a particular python version
+```
+$ pyenv prefix 3.9.7
 ```
 
 # Package installer for Python (PIP)
