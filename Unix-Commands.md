@@ -71,6 +71,21 @@ tmux ls
 
 # reattach a session
 tmux a -t sessionname
+
+# create a window
+ctrl-b + c
+
+# rename a window
+ctrl-b + ,
+
+# split horizontally
+ctrl-b + "
+
+# split vertically
+ctrl-b + %
+
+# close pane or window
+ctrl-b + x
 ```
 
 # Rsync and scp
