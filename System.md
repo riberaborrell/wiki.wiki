@@ -1,5 +1,6 @@
-### Cpu info
-- OS X
+# Cpu info
+
+### OS X
 ```
 # list all the currently available non-opaque values
 $ sysctl -a
@@ -14,7 +15,7 @@ $ sysctl -a | grep machdep.cpu.core_count
 $ sysctl -a | grep machdep.cpu.thread_count
 ```
 
-- Linux
+### Linux
 ```
 # show cpu information file
 $ cat /proc/cpuinfo
@@ -27,8 +28,8 @@ $ cat /proc/cpuinfo | grep processor | wc -l
 
 ```
 
-### GPU info
-- OS X
+# GPU info
+### OS X
 ```
 # show info related to the graphics and displays
 $ system_profiler SPDisplaysDataType
@@ -40,7 +41,7 @@ $ system_profiler SPDisplaysDataType | grep 'Chipset Model'
 $ system_profiler SPDisplaysDataType | grep VRAM
 ```
 
-- Linux
+### Linux
 ```
 $ lspci | grep VGA
 ```
