@@ -101,6 +101,62 @@ scp user@host:/path/file /localpath/file
 scp -r user@host:/path/folder /localpath/folder
 ```
 
+# Monitoring process
+
+### ps aux
+* list processes
+```
+# lists processes started by the user who ran the command
+$ ps
+
+# lists processes from all users
+$ ps -e
+
+# full mode
+$ ps -f
+
+# list processes owned by a user
+$ ps -u user_name
+
+# list process by id
+$ ps -p PID
+
+# where
+UID: user ID of the owner of this process
+PID: process ID number of the process
+PPID: parent process ID of the process
+C: pumber of children the process has
+STIME: start time
+TTY: name of the console that the user is logged in at.
+TIME: amount of CPU processing time that the process has used.
+CMD: name of the command that launched the process
+```
+* extended columns
+```
+# show all columns
+$ ps aux
+
+where
+USER: user owning the process
+PID: process ID of the process
+%CPU: It is the CPU time used divided by the time the process has been running.
+%MEM: ratio of the process’s resident set size to the physical memory on the machine
+VSZ: virtual memory usage of entire process (in KiB)
+RSS: resident set size, the non-swapped physical memory that a task has used (in KiB)
+TTY: controlling tty (terminal)
+STAT: multi-character process state
+START: starting time or date of the process
+TIME: cumulative CPU time
+COMMAND: command with all its arguments
+```
+
+### htop
+```
+$ htop
+```
+
+
+
 # Others
 Remove daemons and agents from startup process
 ```
