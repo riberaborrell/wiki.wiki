@@ -86,6 +86,13 @@ ctrl-b + %
 
 # close pane or window
 ctrl-b + x
+
+# reload tmux config within tmux
+ctrl-b + :
+:source-file ~/.tmux.conf
+
+# reload tmux config in shell
+$ tmux source-file ~/.tmux.conf
 ```
 
 # Rsync and scp
