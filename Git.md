@@ -38,5 +38,21 @@ git remote set-url origin https://github.com/USERNAME/REPOSITORY.git
 git remote set-url origin git@github.com:USERNAME/REPOSITORY.git
 ```
 
+## Branches
+
+```
+# fetch all remote branches
+$ git fetch
+
+# list remote branches
+$ git branch -r
+
+# get remote branch locally
+$ git checkout -b brach-name
+
+# push local branch to remote (-u or --set-upstream)
+$ git push -u origin <branch>
+```
+
 ## SSH
 see: https://help.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh
