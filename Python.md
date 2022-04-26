@@ -80,3 +80,8 @@ printenv
 ```
 echo $PATH
 ```
+
+# Issues
+
+## OS X 10.13.6
+see: https://stackoverflow.com/questions/71728145/problem-with-python-pil-dylib-and-compatibility-with-macos
