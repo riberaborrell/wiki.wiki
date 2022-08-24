@@ -1,6 +1,11 @@
 # Usage
 
+
 ```
+# locate your matplotlib/ configuration directory
+>>> import matplotlib as mpl
+>>> mpl.get_configdir()
+
 # get current backend
 >>> import matplotlib
 >>> matplotlib.get_backend()
