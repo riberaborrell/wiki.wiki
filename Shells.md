@@ -38,6 +38,9 @@ history
 # delete bash history
 rm ~/.bash_history or
 rm ~/.zsh_history
+
+# reload bashrc settings
+source ~/.bashrc
 ```
 
 ## Zsh Shell
@@ -49,8 +52,8 @@ Home brew installed
 ### Zsh Set up
 1. Install Zsh shell:
 
-       zsh --version # (>=5.0.0 needed)
-       brew install zsh 
+       $ zsh --version # (>=5.0.0 needed)
+       $ brew install zsh (OS X)
     
 2. Create Zsh rcfile and set shell variable:
      
