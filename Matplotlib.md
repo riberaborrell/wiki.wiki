@@ -1,4 +1,4 @@
-# Usage
+## change matplotlib backend
 
 
 ```
@@ -14,6 +14,8 @@
 >>> import matplotlib
 >>> matplotlib.get_backend()
 ```
+
+maplotlibrc file template: https://matplotlib.org/stable/tutorials/introductory/customizing.html#the-default-matplotlibrc-file
 
 
 ## Errors
