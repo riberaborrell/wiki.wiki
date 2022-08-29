@@ -6,6 +6,10 @@
 >>> import matplotlib as mpl
 >>> mpl.get_configdir()
 
+# display where the currently active matplotlibrc file was loaded from:
+>>> import matplotlib as mpl
+>>> mpl.matplotlib_fname()
+
 # get current backend
 >>> import matplotlib
 >>> matplotlib.get_backend()
