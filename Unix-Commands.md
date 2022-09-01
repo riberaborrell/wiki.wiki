@@ -19,7 +19,7 @@ useradd -G group_name user_name
 adduser user_name sudo
 ```
 
-# Storage
+# Storage and Quota
 ```
 # show total storage of a directory
 du -h -s -x .
@@ -33,6 +33,11 @@ du -h --max-depth=1 .
 # show the n largest file/directories of a directory
 du -a . | sort -n -r | head -n 10
 du -a --max-depth=1 . | sort -n -r | head -n 10 
+```
+
+```
+# show quota
+quota -s
 ```
 
 
