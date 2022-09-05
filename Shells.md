@@ -70,7 +70,35 @@ Home brew installed
 
 5. See the current Shell. (Actually, see the envvariable $SHELL set on the rcfile of the shell)
     
-       echo $SHELL 
+       echo $SHELL
+
+### antigen set up
+1. Antigen installation
+
+       $ curl -L git.io/antigen > antigen.zsh
+
+2. Create antigen configuration rc file
+
+       $ vim ~/.antigenrc
+
+
+3. Load antigen zsh file and settings from the zshrc file
+
+       # open .zshrc file
+       $ vim ~/.zshrc
+
+       # add the following lines
+
+       # load antigen
+       source "/path-to-your/antigen.zsh"
+
+       # load antigen configurations
+       antigen init ~/.antigenrc
+
+
+
+Documentaion: https://github.com/zsh-users/antigen
+
 
 ### oh-my-zsh set up
 
@@ -78,6 +106,3 @@ Home brew installed
        
        sh -c "$(curl -fsSL https://raw.githubusercontent.com/robbyrussell/oh-my-zsh/master/tools/install.sh)"
 
-2. Antigen installation
-
-       curl -L git.io/antigen > antigen.zsh
