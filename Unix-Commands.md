@@ -46,8 +46,9 @@ quota -s
 ```
 # From remote to local
 rsync -e ssh user@host:source_directory destination
+
 # From local to remote
-rsync -e ssh source directory user@host:destination
+rsync -e ssh source_directory user@host:destination
 
 # if we have ssh access
 # From remote to local
