@@ -6,3 +6,12 @@ client-server model: multiple clients request and receive service from a central
 ~/.ssh/known_hosts
 
 # Config
+
+sshd_config file
+```
+X11Forwarding yes
+X11DisplayOffset 10
+PrintMotd no
+PrintLastLog yes
+TCPKeepAlive yes
+```
