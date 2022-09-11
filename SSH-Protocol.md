@@ -1,15 +1,16 @@
 # Concepts
 
-client-server model: multiple clients request and receive service from a centralized server. The client is the object which request things and the server is the one who answers to such petitions. 
+* client-server model: multiple clients request and receive service from a centralized server. The client is the object which request things and the server is the one who answers to such petitions. 
 
-~/.ssh/authorized_keys: list of authorized public keys of clients. It belongs to the server.
-~/.ssh/known_hosts
+* authorized keys ("~/.ssh/authorized_keys"): list of authorized public keys of clients. It belongs to the server.
+* known hosts ("~/.ssh/known_hosts"):
 
 # Config
 
-sshd_config file
+* sshd configuration file ("/etc/ssh/sshd_config"):
 ```
 X11Forwarding yes
+AllowAgentForwarding yes
 X11DisplayOffset 10
 PrintMotd no
 PrintLastLog yes
