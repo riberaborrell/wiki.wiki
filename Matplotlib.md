@@ -33,9 +33,14 @@ backend : qtagg
 https://matplotlib.org/stable/tutorials/introductory/customizing.html#the-default-matplotlibrc-file
 
 
-## Errors
-
-* ImportError: Failed to import any qt binding
+## PyQt5
+* tutorial: https://python-qt-tutorial.readthedocs.io/en/latest/
+* install
 ```
-pip install PyQt5
+# by pip
+pip install pyqt5, qtpy
+
+# by conda
+conda install pyqt qtpy
+
 ```
