@@ -19,6 +19,9 @@ PrintMotd no
 PrintLastLog yes
 TCPKeepAlive yes
 ```
+* after ssh -X DISPLAY and XAUTHORITY variables should be properly set. If it is not the case ssh is not forwarding the X11 connection.
+* test by checking if the output of ssh -v -X contains Requesting X11 forwarding
+* X11Forwarding and tmux: https://superuser.com/questions/610313/x11-forwarding-doesnt-work-with-multiple-tmux-sessions
 
 # ssh
 
