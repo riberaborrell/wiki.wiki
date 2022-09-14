@@ -5,7 +5,10 @@
 * authorized keys ("~/.ssh/authorized_keys"): list of authorized public keys of clients. It belongs to the server.
 * known hosts ("~/.ssh/known_hosts"):
 
-# Config
+# X11 forwarding
+* X11 forwarding needs to be enabled on both the client side and the server side.
+* On the client side, the -X (capital X) option to ssh enables X11 forwarding.
+* On the server side, X11Forwarding yes must be specified in "/etc/ssh/sshd_config"
 
 * sshd configuration file ("/etc/ssh/sshd_config"):
 ```
