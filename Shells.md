@@ -72,6 +72,7 @@ Home brew installed
     
        echo $SHELL
 
+
 ### antigen set up
 1. Antigen installation
 
