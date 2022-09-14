@@ -16,3 +16,9 @@ PrintMotd no
 PrintLastLog yes
 TCPKeepAlive yes
 ```
+
+# ssh
+
+* how to open the zsh shell directly after ssh?
+
+Careful! If there's an echo or command that outputs anything, it will break the SCP protocol.
