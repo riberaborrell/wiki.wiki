@@ -11,16 +11,12 @@ https://github.com/tmux/tmux/wiki
  
 3. install tmux resurrect plugin: https://github.com/tmux-plugins/tmux-resurrect
 
-### Usefull commands
+### Useful commands
+
+#### Outside a session
 ```
 # make new session
 tmux
-
-# rename session
-ctrl-b + $
-
-# leave session
-ctrl-b + d
 
 # list all sessions
 tmux ls
@@ -28,32 +24,43 @@ tmux ls
 # reattach a session
 tmux a -t sessionname
 
-# create a window
-ctrl-b + c
-
-# rename a window
-ctrl-b + ,
-
-# split horizontally
-ctrl-b + "
-
-# split vertically
-ctrl-b + %
-
-# close pane or window
-ctrl-b + x
-
-# reload tmux config within tmux
-ctrl-b + :
-:source-file ~/.tmux.conf
-
 # reload tmux config in shell
 $ tmux source-file ~/.tmux.conf
 ```
 
+
+#### Inside a session
+```
+# rename session
+prefix + $
+
+# leave session
+prefix + d
+
+# create a window
+prefix + c
+
+# rename a window
+prefix + ,
+
+# split horizontally
+prefix + "
+
+# split vertically
+prefix + %
+
+# close pane or window
+prefix + x
+
+# reload tmux config within tmux
+prefix + :
+:source-file ~/.tmux.conf
+```
+
+
 # Screen
 
-### Usefull commands
+### Useful commands
 ```
 # make new session
 screen -S sessionname
