@@ -1,5 +1,8 @@
 # Tmux
 
+### Documentation
+https://github.com/tmux/tmux/wiki
+
 ### Installation
 
 1. add .tmux.conf file
