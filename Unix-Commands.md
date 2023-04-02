@@ -19,6 +19,26 @@ useradd -G group_name user_name
 adduser user_name sudo
 ```
 
+# Environment variables
+```
+# list environment variables
+$ printenv
+
+# show your path environment variable
+$ echo $PATH
+
+# show your path (human readable)
+$ echo "$PATH" | tr ':' '\n'
+
+# check which shell is running
+$ echo $0 or echo $SHELL
+
+# set your path
+$ export PATH="$PATH:/place/with/the/file"
+
+
+```
+
 # Storage and Quota
 ```
 # show total storage of a directory
