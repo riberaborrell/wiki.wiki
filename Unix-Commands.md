@@ -30,6 +30,9 @@ $ echo $PATH
 # show your path (human readable)
 $ echo "$PATH" | tr ':' '\n'
 
+# remove a directory from path (for example the directories containing anaconda)
+$ export PATH=`echo $PATH | tr ":" "\n" | grep -v "anaconda" | tr "\n" ":"`
+
 # check which shell is running
 $ echo $0 or echo $SHELL
 
