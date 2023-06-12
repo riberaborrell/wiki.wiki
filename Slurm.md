@@ -30,3 +30,8 @@ $ scancel job_id
 $ srun --pty -p partition_name -w node_name bash
 $ htop
 ```
+
+* display job logging info
+```
+$ sacct -j job_id --format="CPUTime, MaxRSS" --units G
+```
