@@ -1,5 +1,5 @@
 ## Working with Environments
-
+https://github.com/riberaborrell/wiki/wiki/_new
 docs: https://pkgdocs.julialang.org/v1/environments/
 
 ```
@@ -13,5 +13,8 @@ Pkg.rm("PackageName")
 
 # clean default environment
 rm ~/.julia/environments/v1.9/Manifest.toml 
-rm ~/.julia/environments/v1.9/Project.toml 
+rm ~/.julia/environments/v1.9/Project.toml
+
+# activate already existing virtual environment
+activate .
 ```
