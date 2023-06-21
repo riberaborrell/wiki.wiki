@@ -18,3 +18,9 @@ rm ~/.julia/environments/v1.9/Project.toml
 # activate already existing virtual environment
 activate .
 ```
+
+## Revise package
+```
+# load file name and track future changes
+includet(filename)
+```
