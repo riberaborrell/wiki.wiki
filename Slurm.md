@@ -2,10 +2,27 @@
 https://slurm.schedmd.com/quickstart.html
 
 ## User commands
-* reports the state of partitions and nodes managed by Slurm
+* Partitions
 ```
+# list partitions
 $ sinfo
+
+# show partition information
 $ scontrol show partition
+$ scontrol show partition partition_name
+```
+
+* Nodes
+```
+# list nodes
+$ sinfo -N
+
+# show node information
+$ scontrol show node
+$ scontrol show node node_name
+
+# show nodes's memory 
+$ scontrol -o show nodes | awk '{ print $1, $20}'
 ```
 
 * reports the state of jobs or job steps
