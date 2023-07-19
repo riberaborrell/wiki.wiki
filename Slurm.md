@@ -42,6 +42,12 @@ $ srun -p partition_name -w node_name job_command
 $ scancel job_id
 ```
 
+* interactive job
+```
+$ srun --pty --x11 bash
+$ salloc --nodes=1 --ntasks-per-node=20 --mem-per-cpu=8G --time=01:00:00 --x11
+```
+
 * see memory resources in a partition
 ```
 $ srun --pty -p partition_name -w node_name bash
