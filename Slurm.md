@@ -1,8 +1,8 @@
-## Documentation
+# Documentation
 https://slurm.schedmd.com/quickstart.html
 
-## User commands
-* Partitions
+# User commands
+### Partitions
 ```
 # list partitions
 $ sinfo
@@ -10,9 +10,14 @@ $ sinfo
 # show partition information
 $ scontrol show partition
 $ scontrol show partition partition_name
+
+# see memory resources in a partition
+$ srun --pty -p partition_name -w node_name bash
+$ htop
 ```
 
-* Nodes
+
+### Nodes
 ```
 # list nodes
 $ sinfo -N
@@ -25,6 +30,7 @@ $ scontrol show node node_name
 $ scontrol -o show nodes | awk '{ print $1, $20}'
 ```
 
+### Jobs
 * reports the state of jobs or job steps
 ```
 $ squeue
@@ -48,13 +54,12 @@ $ srun --pty --x11 bash
 $ salloc --nodes=1 --ntasks-per-node=20 --mem-per-cpu=8G --time=01:00:00 --x11
 ```
 
-* see memory resources in a partition
-```
-$ srun --pty -p partition_name -w node_name bash
-$ htop
-```
+### Logging
 
-* display job logging info
 ```
+# display job logging info
 $ sacct -j job_id --format="CPUTime, MaxRSS" --units G
+
+# show your sent jobs up to a certain time
+$ sacct --starttime YYYY-MM-DD --format=jobid,jobname -u username
 ```
