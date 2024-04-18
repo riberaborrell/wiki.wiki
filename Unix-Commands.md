@@ -66,13 +66,19 @@ quota -s
 # find
 * find files in a directory: 
 ```
-find directory_path -iname 'regex'
+find /path/to/dir -iname 'regex'
 ```
 
 * find and delete files in a directory: 
 ```
-find directory_path -name 'file_name' -exec rm {} \;
+find /path/to/dir -name 'file_name' -exec rm {} \;
 ```
+
+* delete empty directories
+```
+find /path/to/dir -empty -type d -delete
+```
+
 
 # Rsync and scp
 ```
