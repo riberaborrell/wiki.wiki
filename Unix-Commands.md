@@ -63,7 +63,16 @@ du -a --max-depth=1 . | sort -n -r | head -n 10
 quota -s
 ```
 
+# find
+* find files in a directory: 
+```
+find directory_path -iname 'regex'
+```
 
+* find and delete files in a directory: 
+```
+find directory_path -name 'file_name' -exec rm {} \;
+```
 
 # Rsync and scp
 ```
