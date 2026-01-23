@@ -5,11 +5,28 @@ https://github.com/tmux/tmux/wiki
 
 ### Installation
 
-1. add .tmux.conf file
+1. install tmux
+```
+# os x
+brew install tmux
+# debian or ubuntu
+apt install tmux
+```
 
-2. install tmux plugin manager (need tmux 1.9!): https://github.com/tmux-plugins/tpm
+2. add .tmux.conf file
+
+3. install tmux plugin manager (need tmux 1.9!): https://github.com/tmux-plugins/tpm
  
-3. install tmux resurrect plugin: https://github.com/tmux-plugins/tmux-resurrect
+4. install tmux resurrect plugin: https://github.com/tmux-plugins/tmux-resurrect
+
+
+### Settings
+Change default prefix C-b to C-a
+```
+set -g prefix C-a
+unbind C-b
+bind C-a send-prefix
+```
 
 ### Useful commands
 
