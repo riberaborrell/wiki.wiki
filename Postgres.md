@@ -1,21 +1,47 @@
 # Documentation
+```bash
+https://www.postgresql.org/docs/current/
 ```
-https://www.postgresql.org/docs/
-https://www.postgresql.org/docs/9.2/static/ddl-constraints.html #FK definition in table creation
-```
+
 # Installation
+Install PosgreSQL
+
+_mac OS_
+```bash
+brew update
+brew install postgres
 ```
-https://postgresapp.com/
+
+Start the PostgreSQL service in the background:
+
+_mac OS_
+```bash
+brew services start postgresql
 ```
+
 # Useful commands
 ### General overview
-```
-\l  #list of databases
-\du  #list of rolles (users)
-\deu+  #list of user mappings
-\c myproject
-\dt  #list of relations (tables)
-\d+ tablename  #table description
+```bash
+# list databases
+\l
+
+# list users
+\du  
+
+# connect to a database
+\c database_name
+
+# list database relations (tables)
+\dt 
+
+# show table information
+\d+ table_name  #table description
+
+# execute a script
+\i script.sql
+
+# list of user mappings
+\deu+  
 ```
 ### Databases
 Create a database
