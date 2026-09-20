@@ -19,7 +19,7 @@ apt install tmux    # debian or ubuntu
 
 
 ### Settings
-Change default prefix C-b to C-a
+Change default prefix `C-b` to `C-a`
 ```
 set -g prefix C-a
 unbind C-b
