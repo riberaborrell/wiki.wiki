@@ -28,18 +28,25 @@ When you start a shell in a terminal in an existing session, you get an interact
 However, when Terminal.app on MacOS opens a new window, it will run .bash_profile. Not, as users familiar with other Unix systems would expect, .bashrc. Therefore, we could keeep it empty.
 
 ### Useful commands
+
+Get user
 ```
-# get user
 whoami
+```
 
-# get bash history
+Get bash history
+```
 history
+```
 
-# delete bash history
+Delete bash history
+```
 rm ~/.bash_history or
 rm ~/.zsh_history
+```
 
-# reload bashrc settings
+Reload bashrc settings
+```
 source ~/.bashrc
 ```
 
@@ -51,51 +58,50 @@ Home brew installed
 
 ### Zsh Set up
 1. Install Zsh shell:
-
-       $ zsh --version # (>=5.0.0 needed)
-       $ brew install zsh (OS X)
-    
+```
+zsh --version # (>=5.0.0 needed)
+brew install zsh (OS X)
+```    
 2. Create Zsh rcfile and set shell variable:
-     
-       vim ~/.zshrc
-       SHELL=/bin/zsh
+```
+vim ~/.zshrc
+SHELL=/bin/zsh
+```
 
 3. Set Zsh shell as a default shell for new windows: 
-
-       change the path order from '/bin/bash' to '/bin/zsh --login' in the Terminal settings.
+```
+change the path order from '/bin/bash' to '/bin/zsh --login' in the Terminal settings.
+```
        
 4. Change to Zsh shell:
-
-       exec zsh
+```
+exec zsh
+```
 
 5. See the current Shell. (Actually, see the envvariable $SHELL set on the rcfile of the shell)
-    
-       echo $SHELL
-
+```
+echo $SHELL
+```
 
 ### antigen set up
 1. Antigen installation
-
-       $ curl -L git.io/antigen > antigen.zsh
+```
+curl -L git.io/antigen > antigen.zsh
+```
 
 2. Create antigen configuration rc file
+```
+vim ~/.antigenrc
+```
 
-       $ vim ~/.antigenrc
+3. Load antigen zsh file and settings from the zshrc file. Add the following lines to the `.zshrc` file
+```
+# load antigen
+source "/path-to-your/antigen.zsh"
 
-
-3. Load antigen zsh file and settings from the zshrc file
-
-       # open .zshrc file
-       $ vim ~/.zshrc
-
-       # add the following lines
-
-       # load antigen
-       source "/path-to-your/antigen.zsh"
-
-       # load antigen configurations
-       antigen init ~/.antigenrc
-
+# load antigen configurations
+antigen init ~/.antigenrc
+```
 
 
 Documentaion: https://github.com/zsh-users/antigen
@@ -104,6 +110,7 @@ Documentaion: https://github.com/zsh-users/antigen
 ### oh-my-zsh set up
 
 1. Basic installation
-       
-       sh -c "$(curl -fsSL https://raw.githubusercontent.com/robbyrussell/oh-my-zsh/master/tools/install.sh)"
+```
+sh -c "$(curl -fsSL https://raw.githubusercontent.com/robbyrussell/oh-my-zsh/master/tools/install.sh)"
+```
 
