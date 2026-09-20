@@ -13,9 +13,9 @@ apt install tmux     # debian or ubuntu
 
 2. add `~/.tmux.conf` file
 
-3. install tmux plugin manager (need tmux 1.9!): https://github.com/tmux-plugins/tpm
+3. install _tmux plugin manager_ `tpm` (need tmux 1.9!): https://github.com/tmux-plugins/tpm
  
-4. install tmux resurrect plugin: https://github.com/tmux-plugins/tmux-resurrect
+4. install tmux `resurrect` plugin: https://github.com/tmux-plugins/tmux-resurrect
 
 
 ### Settings
@@ -86,6 +86,9 @@ prefix + %    # split vertically
 prefix + x    # close pane or window
 prefix + :    # reload tmux config within tmux
 :source-file ~/.tmux.conf
+
+prefix + Ctrl-s    # save session (resurrect plugin must be installed)
+prefix + Ctrl-r    # restore session (resurrect plugin must be installed)
 ```
 
 
