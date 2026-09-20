@@ -7,11 +7,11 @@ https://github.com/tmux/tmux/wiki
 
 1. install tmux
 ```
-brew install tmux   # os x
-apt install tmux    # debian or ubuntu
+brew install tmux    # os x
+apt install tmux     # debian or ubuntu
 ```
 
-2. add .tmux.conf file
+2. add `~/.tmux.conf` file
 
 3. install tmux plugin manager (need tmux 1.9!): https://github.com/tmux-plugins/tpm
  
@@ -19,21 +19,24 @@ apt install tmux    # debian or ubuntu
 
 
 ### Settings
-Change default prefix `C-b` to `C-a`
+Change default prefix, e.g. `C-b` to `C-a` (add lines in the `~/.tmux.conf` file)
 ```
 set -g prefix C-a
 unbind C-b
 bind C-a send-prefix
+```
+Reload tmux config in shell
+```
+tmux source-file ~/.tmux.conf  
 ```
 
 ### Useful commands
 
 #### Outside a session
 ```
-tmux                             # make new session
-tmux ls                          # list all sessions
-tmux a -t sessionname            # reattach a session
-tmux source-file ~/.tmux.conf    # reload tmux config in shell
+tmux                     # make new session
+tmux ls                  # list all sessions
+tmux a -t sessionname    # reattach a session
 ```
 
 
