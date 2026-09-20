@@ -1,47 +1,62 @@
-# Cpu info
+# CPU INFO
 
-### OS X
+#### OS X
+List all the currently available non-opaque values
 ```
-# list all the currently available non-opaque values
-$ sysctl -a
-
-# model name
-$ sysctl -a | grep machdep.cpu.brand_string
-
-# number of cores
-$ sysctl -a | grep machdep.cpu.core_count
-
-# number of threads
-$ sysctl -a | grep machdep.cpu.thread_count
+sysctl -a
 ```
 
-### Linux
+Print CPU model name
 ```
-# show cpu information file
-$ cat /proc/cpuinfo
-
-# model name
-$ cat /proc/cpuinfo | grep 'model name' | uniq
-
-# processing units
-$ cat /proc/cpuinfo | grep processor | wc -l
-
+sysctl -a | grep machdep.cpu.brand_string
 ```
 
-# GPU info
-### OS X
+Print number of cores
 ```
-# show info related to the graphics and displays
-$ system_profiler SPDisplaysDataType
-
-# model name
-$ system_profiler SPDisplaysDataType | grep 'Chipset Model'
-
-# Video RAM
-$ system_profiler SPDisplaysDataType | grep VRAM
+sysctl -a | grep machdep.cpu.core_count
 ```
 
-### Linux
+Print number of threads
 ```
-$ lspci | grep VGA
+sysctl -a | grep machdep.cpu.thread_count
+```
+
+#### Linux
+
+Show CPU information file
+```
+cat /proc/cpuinfo
+```
+
+Print CPU model name
+```
+cat /proc/cpuinfo | grep 'model name' | uniq
+```
+
+Print processing units
+```
+cat /proc/cpuinfo | grep processor | wc -l
+```
+
+# GPU INFO
+
+#### OS X
+Show info related to the graphics and displays
+```
+system_profiler SPDisplaysDataType
+```
+
+Print GPU model name
+```
+system_profiler SPDisplaysDataType | grep 'Chipset Model'
+```
+
+Video RAM
+```
+system_profiler SPDisplaysDataType | grep VRAM
+```
+
+#### Linux
+```
+lspci | grep VGA
 ```
