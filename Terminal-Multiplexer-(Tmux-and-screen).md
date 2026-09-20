@@ -19,13 +19,48 @@ apt install tmux     # debian or ubuntu
 
 
 ### Settings
-Change default prefix, e.g. `C-b` to `C-a` (add lines in the `~/.tmux.conf` file)
+Add the following configuration settings in the `~/.tmux.conf` file
+
+Change default prefix, e.g. `C-b` to `C-a`
 ```
+# remap prefix from 'C-b' to 'C-a'
 set -g prefix C-a
 unbind C-b
 bind C-a send-prefix
 ```
-Reload tmux config in shell
+
+Change default split commands, e.g. we split panes using `|` (vertical split) and `-` horizontal split
+```
+# split panes using | and -
+bind | split-window -h
+bind - split-window -v
+unbind '"'
+unbind %
+```
+
+Change default pane switching commands
+```
+# switch panes using Alt-[ijkl] without prefix
+bind -n M-j select-pane -L
+bind -n M-l select-pane -R
+bind -n M-i select-pane -U
+bind -n M-k select-pane -D
+```
+
+Change kill command to `k`
+```
+# change kill command to k
+unbind &
+bind k kill-pane
+```
+
+Enable mouse mode
+```
+# Enable mouse mode
+set -g mouse on
+```
+
+Reload `~/.tmux.conf` file in shell
 ```
 tmux source-file ~/.tmux.conf  
 ```
