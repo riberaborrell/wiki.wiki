@@ -7,10 +7,8 @@ https://github.com/tmux/tmux/wiki
 
 1. install tmux
 ```
-# os x
-brew install tmux
-# debian or ubuntu
-apt install tmux
+brew install tmux   # os x
+apt install tmux    # debian or ubuntu
 ```
 
 2. add .tmux.conf file
@@ -32,45 +30,23 @@ bind C-a send-prefix
 
 #### Outside a session
 ```
-# make new session
-tmux
-
-# list all sessions
-tmux ls
-
-# reattach a session
-tmux a -t sessionname
-
-# reload tmux config in shell
-$ tmux source-file ~/.tmux.conf
+tmux                             # make new session
+tmux ls                          # list all sessions
+tmux a -t sessionname            # reattach a session
+tmux source-file ~/.tmux.conf    # reload tmux config in shell
 ```
 
 
 #### Inside a session
 ```
-# rename session
-prefix + $
-
-# leave session
-prefix + d
-
-# create a window
-prefix + c
-
-# rename a window
-prefix + ,
-
-# split horizontally
-prefix + "
-
-# split vertically
-prefix + %
-
-# close pane or window
-prefix + x
-
-# reload tmux config within tmux
-prefix + :
+prefix + $    # rename session
+prefix + d    # leave session
+prefix + c    # create a window
+prefix + ,    # rename a window
+prefix + "    # split horizontally
+prefix + %    # split vertically
+prefix + x    # close pane or window
+prefix + :    # reload tmux config within tmux
 :source-file ~/.tmux.conf
 ```
 
@@ -79,18 +55,9 @@ prefix + :
 
 ### Useful commands
 ```
-# make new session
-screen -S sessionname
-
-# leave session
-ctrl-a + d
-
-# list all screens sessions
-screen -ls
-
-# reattach a session
-screen -r sessionname
-
-# kill screen
-screen -S 23536 -X quit
+screen -S sessionname      # make new session
+ctrl-a + d                 # leave session
+screen -ls                 # list all screens sessions
+screen -r sessionname      # reattach a session
+screen -S 23536 -X quit    # kill screen
 ```
