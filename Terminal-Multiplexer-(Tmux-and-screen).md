@@ -60,6 +60,13 @@ Enable mouse mode
 set -g mouse on
 ```
 
+Change how to count windows, starting from 1 instead of 0
+```
+# Start windows and panes at 1, not 0
+set -g base-index 1
+setw -g pane-base-index 1
+```
+
 Reload `~/.tmux.conf` file in shell
 ```
 tmux source-file ~/.tmux.conf  
